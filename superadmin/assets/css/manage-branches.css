@@ -1,0 +1,432 @@
+/* =========================================================
+   Super Admin - Branch Management Styles (Enhanced)
+   Improved for modern UI: softer shadows, better contrast,
+   consistent spacing, hover animations, and responsive layout.
+========================================================= */
+
+/* ========== Summary Cards ========== */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.75rem;
+    margin-bottom: 2.5rem;
+}
+
+/* Accessibility and small enhancements */
+:root {
+    --primary: #4a6cf7;
+    --border-color: #eee;
+    --shadow-soft: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Focus states for keyboard users */
+.action-buttons button:focus, .btn-add:focus, .btn-save:focus, .btn-cancel:focus {
+        outline: 3px solid rgba(74,108,247,0.12);
+        outline-offset: 2px;
+}
+
+/* Responsive: stack action buttons on mobile */
+@media (max-width: 600px) {
+        .action-buttons { flex-direction: column; gap: 0.5rem; }
+        .action-buttons button { width: 100%; height: auto; padding: 0.6rem 0.75rem; }
+        .table-card { padding: 1rem; }
+}
+
+.card {
+    background: linear-gradient(145deg, #ffffff, #f9f9ff);
+    border-radius: 12px;
+    padding: 1.75rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    transition: all 0.25s ease-in-out;
+    border: 1px solid #eee;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.card-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #eaf0ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1.25rem;
+    box-shadow: inset 0 0 6px rgba(74, 108, 247, 0.1);
+}
+
+.card-icon i {
+    font-size: 1.75rem;
+    color: #4a6cf7;
+}
+
+.card-info h3 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #2b2b2b;
+}
+
+.card-info p {
+    margin: 0.25rem 0 0;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ========== Table Styles ========== */
+.table-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    padding: 1.75rem;
+    margin-top: 2rem;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+}
+
+.table-title {
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #222;
+}
+
+/* ========== Status Badges ========== */
+.status-badge {
+    padding: 0.35rem 0.85rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    letter-spacing: 0.3px;
+}
+
+.status-badge.active {
+    background: #e7f8e9;
+    color: #1b7d2b;
+}
+
+.status-badge.inactive {
+    background: #fdeaea;
+    color: #b71c1c;
+}
+
+.status-badge.pending {
+    background: #fff4e5;
+    color: #ef6c00;
+}
+
+/* ========== Property & Staff Count Badges (Design) ========== */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.875rem;
+    color: #fff;
+    text-decoration: none;
+    transition: transform 0.16s ease, box-shadow 0.16s ease, opacity 0.12s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.badge .badge-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.12);
+    font-size: 0.9rem;
+}
+
+.badge-info {
+    background: linear-gradient(90deg,#4a90e2,#2b6fd6);
+}
+
+.badge-primary {
+    background: linear-gradient(90deg,#34c759,#28a745);
+}
+
+.badge:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.09);
+}
+
+/* Compact pill used in table for counts */
+.badge-count {
+    padding: 0.3rem 0.6rem;
+    font-weight: 700;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+/* Make sure button.badge maps to same visuals */
+button.badge {
+    border: none;
+    background: none;
+    cursor: pointer;
+    color:#797979;
+}
+
+@media (max-width: 600px) {
+    .badge { font-size: 0.82rem; padding: 0.28rem 0.5rem; }
+    .badge .badge-icon { width: 24px; height: 24px; }
+}
+
+/* ========== Action Buttons ========== */
+.action-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.action-buttons button {
+    width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-buttons button:hover {
+    transform: scale(1.08);
+}
+
+.btn-view { background: #e3f2fd; color: #1976d2; }
+.btn-edit { background: #e8f5e9; color: #388e3c; }
+.btn-history { background: #f3e5f5; color: #7b1fa2; }
+.btn-delete { background: #ffebee; color: #c62828; }
+
+/* ========== Modal Styles ========== */
+.modal {
+  display: none; /* hidden by default */
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+
+  /* ✅ Center perfectly */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.modal-content {
+  background: #fff;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh; /* ✅ prevent overflow */
+  overflow-y: auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-header {
+    padding: 1.5rem;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    margin: 0;
+    color: #222;
+    font-weight: 600;
+}
+
+.close {
+    font-size: 1.75rem;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close:hover { color: #000; }
+
+.modal-body {
+    padding: 1.75rem;
+}
+
+/* ========== Form Styles ========== */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #222;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #4a6cf7;
+    outline: none;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+/* ========== Alerts ========== */
+.alert {
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.alert-warning {
+    background: #fff4e5;
+    color: #ef6c00;
+    border: 1px solid #ffe0b2;
+}
+
+.alert i { font-size: 1.25rem; }
+
+/* ========== Buttons ========== */
+.page-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1.5rem; /* Added margin for spacing */
+}
+
+.btn-refresh,
+.btn-export,
+.btn-add {
+    padding: 0.6rem 1.25rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    transition: all 0.2s;
+    font-weight: 500;
+}
+
+.btn-refresh { background: #f7f7f7; color: #333; }
+.btn-export { background: #e3f2fd; color: #1976d2; }
+.btn-add { background: #4a6cf7; color: #fff; }
+.btn-save, .btn-cancel {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-save { background: #4a6cf7; color: #fff; }
+.btn-cancel { background: #f5f5f5; color: #333; }
+
+/* ========== Staff List ========== */
+.staff-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.staff-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 6px;
+    border: 1px solid #eee;
+}
+
+.staff-info h4 {
+    margin: 0;
+    color: #222;
+    font-weight: 600;
+}
+
+.staff-info p {
+    margin: 0.25rem 0;
+    color: #666;
+}
+
+/* ========== History Timeline ========== */
+.history-timeline {
+    position: relative;
+    padding: 1rem 0;
+}
+
+.timeline-item {
+    position: relative;
+    padding: 1rem 0 1rem 2rem;
+    border-left: 2px solid #e0e0e0;
+}
+
+.timeline-item:last-child { border-left: none; }
+
+.timeline-date {
+    font-size: 0.875rem;
+    color: #777;
+    margin-bottom: 0.5rem;
+}
+
+.timeline-content {
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 6px;
+    border: 1px solid #eee;
+}
+
+.timeline-content h4 {
+    margin: 0 0 0.5rem;
+    color: #222;
+}
+
+.timeline-content p {
+    margin: 0 0 0.5rem;
+    color: #555;
+}

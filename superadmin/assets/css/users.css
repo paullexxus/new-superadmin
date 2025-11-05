@@ -1,0 +1,711 @@
+/* ============ ENHANCED USERS STYLES ============ */
+/* ===========================================================
+   SEARCH & FILTERS SECTION - ENHANCED DESIGN
+   -----------------------------------------------------------
+   - Styled to match Add User form (consistent shadows, radius)
+   - Includes hover effects, transitions, and compact layout
+   - Fully responsive for mobile and tablets
+   =========================================================== */
+
+.search-form {
+  background: #ffffff !important; /* Clean white background */
+  border-radius: 12px !important; /* Rounded corners */
+  padding: 20px 24px !important;  /* Spacious padding */
+  margin-bottom: 25px !important;
+  margin-top: 15px !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08) !important; /* Subtle elevation */
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 14px !important; /* Gap between items */
+  border: 1px solid #f0f0f0 !important; /* Light boundary line */
+  transition: box-shadow 0.3s ease;
+}
+
+/* Hover effect for subtle depth */
+.search-form:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* ===========================
+   SEARCH INPUT FIELD
+   =========================== */
+.search-form input[type="text"] {
+  flex: 1;
+  min-width: 240px;
+  padding: 10px 14px;
+  border: 1px solid #dcdfe3;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #333;
+  background: #fafafa;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Focus state with glow */
+.search-form input[type="text"]:focus {
+  outline: none;
+  background: #fff;
+  border-color: #1abc9c;
+  box-shadow: 0 0 0 3px rgba(26, 188, 156, 0.15);
+}
+
+/* Placeholder text color for better UX */
+.search-form input[type="text"]::placeholder {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* ===========================
+   DROPDOWN FILTERS
+   =========================== */
+.search-form .form-select {
+  min-width: 160px;
+  padding: 10px 12px;
+  border: 1px solid #dcdfe3;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #333;
+  background-color: #fff;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+/* On hover */
+.search-form .form-select:hover {
+  border-color: #1abc9c;
+}
+
+/* Focused dropdown */
+.search-form .form-select:focus {
+  outline: none;
+  border-color: #1abc9c;
+  box-shadow: 0 0 0 3px rgba(26, 188, 156, 0.15);
+}
+
+/* ===========================
+   SEARCH BUTTON
+   =========================== */
+.search-form .btn-search {
+  background: #1abc9c;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover / Focus */
+.search-form .btn-search:hover,
+.search-form .btn-search:focus {
+  background: #16a085;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(26, 188, 156, 0.25);
+}
+
+/* Active (click) state */
+.search-form .btn-search:active {
+  transform: scale(0.98);
+  box-shadow: none;
+}
+
+/* ===========================
+   CLEAR BUTTON
+   =========================== */
+.search-form .btn-clear {
+  background: transparent;
+  border: 1px solid #dcdfe3;
+  color: #333;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover animation */
+.search-form .btn-clear:hover {
+  background-color: #f2f3f5;
+  border-color: #1abc9c;
+  color: #1abc9c;
+  transform: translateY(-1px);
+}
+
+/* Active state for Clear */
+.search-form .btn-clear:active {
+  transform: scale(0.98);
+}
+
+/* ===========================
+   ICON STYLING
+   =========================== */
+.search-form .btn-search i,
+.search-form .btn-clear i {
+  font-size: 0.9rem;
+}
+/* Search and Filters */
+.filters-container {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+.filters-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: end;
+}
+
+.filter-group {
+  flex: 1;
+  min-width: 200px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #495057;
+}
+
+.filter-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Form Controls */
+.form-control {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: border-color 0.3s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn-primary {
+  background-color: #3498db;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #2980b9;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #ddd;
+  color: #495057;
+}
+
+.btn-outline:hover {
+  background-color: #f8f9fa;
+  border-color: #adb5bd;
+}
+
+/* Add User Form */
+.add-user-form {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: end;
+}
+
+.add-user-form input,
+.add-user-form select {
+  flex: 1;
+  min-width: 180px;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.btn-add {
+  background-color: #2ecc71;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn-add:hover {
+  background-color: #27ae60;
+}
+
+/* Enhanced Table Styles */
+.table-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px 0 20px;
+  margin-bottom: 15px;
+}
+
+.table-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.table-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* User Table */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-table th {
+  background-color: #f8f9fa;
+  padding: 12px 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 1px solid #dee2e6;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.user-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e9ecef;
+  color: #495057;
+  font-size: 0.9rem;
+}
+
+.user-table tbody tr {
+  transition: background-color 0.2s;
+}
+
+.user-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.user-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Role Badges */
+.role-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.role-badge.admin {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.role-badge.host {
+  background-color: #3498db;
+  color: white;
+}
+
+.role-badge.guest {
+  background-color: #2ecc71;
+  color: white;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-view, .btn-edit, .btn-delete {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.3s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+}
+
+.btn-view {
+  background-color: #3498db;
+  color: white;
+}
+
+.btn-edit {
+  background-color: #f39c12;
+  color: white;
+}
+
+.btn-delete {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.btn-view:hover { background-color: #2980b9; }
+.btn-edit:hover { background-color: #e67e22; }
+.btn-delete:hover { background-color: #c0392b; }
+
+/* Status Badges */
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.status.active {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status.inactive {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status.suspended {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Modal Styles */
+.modal {
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: none;
+}
+
+.modal-content {
+  background-color: white;
+  margin: 5% auto;
+  padding: 0;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 600px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.modal-header {
+  padding: 20px;
+  border-bottom: 1px solid #e9ecef;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 1;
+}
+
+.modal-header h3 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.close {
+  color: #aaa;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: #000;
+}
+
+.modal-body {
+  padding: 20px;
+}
+
+/* User Details Grid */
+.user-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.detail-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-group label {
+  font-weight: 600;
+  color: #495057;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.detail-group span {
+  color: #6c757d;
+}
+
+/* Bookings Section */
+.bookings-section h4 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  border-bottom: 1px solid #e9ecef;
+  padding-bottom: 8px;
+}
+
+.booking-item {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  border-left: 4px solid #3498db;
+}
+
+.booking-unit {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.booking-dates {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.booking-status {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.booking-status.completed {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.booking-status.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.booking-status.cancelled {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .filters-row {
+    flex-direction: column;
+  }
+  
+  .filter-group {
+    min-width: 100%;
+  }
+  
+  .add-user-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .add-user-form input,
+  .add-user-form select {
+    min-width: 100%;
+  }
+  
+  .user-details-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .table-header {
+    flex-direction: column;
+    gap: 15px;
+    align-items: start;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+  
+  .user-table {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  .modal-content {
+    width: 95%;
+    margin: 10% auto;
+  }
+}
+
+/* Loading state */
+.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* ===========================
+   SEARCH & FILTERS SECTION
+   =========================== */
+
+   .search-form {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 18px 24px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+
+/* Search input */
+.search-form input[type="text"] {
+  flex: 1;
+  min-width: 240px;
+  padding: 10px 14px;
+  border: 1px solid #dcdfe3;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #333;
+  transition: all 0.2s ease-in-out;
+}
+
+.search-form input[type="text"]:focus {
+  outline: none;
+  border-color: #1abc9c;
+  box-shadow: 0 0 0 3px rgba(26, 188, 156, 0.15);
+}
+
+/* Dropdown filters */
+.search-form .form-select {
+  min-width: 150px;
+  padding: 10px 12px;
+  border: 1px solid #dcdfe3;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #333;
+  background-color: #fff;
+  transition: all 0.2s;
+}
+
+.search-form .form-select:hover {
+  border-color: #1abc9c;
+}
+
+/* Buttons */
+.search-form .btn-search {
+  background: #1abc9c;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+
+.search-form .btn-search:hover {
+  background: #16a085;
+}
+
+.search-form .btn-clear {
+  background: transparent;
+  border: 1px solid #dcdfe3;
+  color: #333;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.search-form .btn-clear:hover {
+  background-color: #f2f3f5;
+  border-color: #1abc9c;
+  color: #1abc9c;
+}
+@media (max-width: 768px) {
+  .search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .search-form .btn-search, .search-form .btn-clear {
+    width: 100%;
+  }
+}
+
